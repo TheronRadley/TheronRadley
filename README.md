@@ -1,118 +1,53 @@
-<div align="center">
-
 # Theron Radley
 
-**Software engineer · Product builder**
+**Software engineer · Product builder · Systems explorer**
 
 Building developer tools, low-level systems, and software designed to be useful.
 
-[**Website**](https://theronradley.vercel.app) &nbsp;·&nbsp; [**Projects**](https://github.com/TheronRadley?tab=repositories) &nbsp;·&nbsp; [**LinkedIn**](https://linkedin.com/in/theron-radley-231305391/) &nbsp;·&nbsp; [**Email**](mailto:theron.radley.inquiries@gmail.com)
-
-</div>
+[Projects](https://github.com/TheronRadley?tab=repositories) · [LinkedIn](https://linkedin.com/in/theron-radley-231305391/) · [X](https://x.com/TheronRadley) · [Email](mailto:theron.radley.inquiries@gmail.com)
 
 ---
 
 ### About
 
-I work across systems programming, developer tooling, and full-stack applications. I like understanding software from the inside out, then using that knowledge to make tools that are efficient, practical, and straightforward to use.
+I work across systems programming, developer tooling, and full-stack applications. I like understanding software from the inside out, then using that knowledge to make tools that are practical and straightforward to use.
 
-My projects range from a programming language and an operating system to desktop utilities, databases, and performance tools. I'm also building with [Undrocs](https://github.com/Undrocs).
+I'm currently building with **Undrocs** and **Decaspark**. My projects span kernels, developer tools, databases, security-focused applications, and more.
 
-### Selected work
+### Recent projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [QR Studio](https://github.com/TheronRadley/qr-code-generator) | A browser-based studio for creating, styling, and exporting QR codes, with local processing. | TypeScript |
+| [Rampart](https://github.com/TheronRadley/rampart) | An open-source password manager with client-side encrypted vaults, password health tools, and sharing features. Its protocol has not yet undergone an independent third-party audit. | TypeScript |
+| [Boreal](https://github.com/TheronRadley/boreal) | An experimental 32-bit x86 hobby kernel with a keyboard-driven VGA interface and PS/2 shell. | C |
+| [ctr](https://github.com/TheronRadley/ctr) | A minimal Linux container runtime prototype exploring namespaces, cgroups, mount isolation, and overlayfs. Not a security sandbox. | Go |
 
-**[Gable](https://github.com/Undrocs/gable)**  
-An experimental, statically typed programming language with a native compilation pipeline and an emphasis on approachable syntax.
+### More selected work
 
-<sub>C++ · Compilers · Pre-1.0</sub>
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Riftmap](https://github.com/TheronRadley/riftmap) | A local-first codebase explorer for repository structure, dependencies, and maintenance hotspots. | Zig · TypeScript |
+| [SQLite Clone](https://github.com/TheronRadley/sqlite-clone) | A from-scratch embedded database with SQL parsing, B-tree storage, indexes, and basic transactions. | C++20 |
+| [Raster](https://github.com/TheronRadley/raster) | A minimal, keyboard-first terminal text editor and command prompt. | Rust |
+| [Routeplane](https://github.com/TheronRadley/routeplane) | An experimental reverse proxy for routing, resilience, traffic shadowing, and benchmarking. | Java |
+| [Chess Engine](https://github.com/TheronRadley/chess-engine) | A UCI chess engine with legal move generation, search, and position evaluation. | Rust |
+| [Tiny Git](https://github.com/TheronRadley/tiny-git) | An educational Git-inspired version-control system built from scratch. | Python |
+| [Wiremark](https://github.com/TheronRadley/wiremark) | A CLI for measuring HTTP latency, throughput, and failure rates. | Go |
+| [WhatStack](https://github.com/TheronRadley/whatstack) | A browser extension for exploring the technologies behind websites. | TypeScript · React |
+| [Ro-Physics](https://github.com/TheronRadley/ro-physics) | A 2D rigid-body physics engine with collision detection and spatial queries. | Rust |
+| [Smart File Organizer](https://github.com/TheronRadley/smart-file-organizer) | A file organization tool with previews, collision handling, and guarded undo. | Python |
 
-</td>
-<td width="50%" valign="top">
-
-**[SYPAS](https://github.com/TheronRadley/sypas)**  
-An operating system built from scratch, with a custom UEFI bootloader, boot protocol, and x86-64 kernel. Early development.
-
-<sub>C · Assembly · OS development</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Riftmap](https://github.com/TheronRadley/riftmap)**  
-A local-first codebase explorer for analyzing repository structure, dependencies, complexity, and maintenance hotspots.
-
-<sub>Zig · TypeScript · React · Electron</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[SQLite Clone](https://github.com/TheronRadley/sqlite-clone)**  
-A from-scratch embedded database engine with SQL parsing, B-Tree storage, indexing, and transaction support.
-
-<sub>C++20 · Databases · Storage engines</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Smart File Organizer](https://github.com/TheronRadley/smart-file-organizer)**  
-A local-first file organization tool with dry-run previews, conflict handling, and undo support.
-
-<sub>Python · Filesystems · Automation</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Wiremark](https://github.com/TheronRadley/wiremark)**  
-An HTTP benchmarking CLI for measuring latency, throughput, and failure rates, with endpoint comparisons and reports.
-
-<sub>Go · HTTP · Performance</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[Ro-Physics](https://github.com/TheronRadley/ro-physics)**  
-A 2D rigid-body physics engine featuring collision detection, constraints, continuous collision detection, and spatial queries.
-
-<sub>Rust · Physics simulation · WGPU</sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Automatic Report Generator](https://github.com/TheronRadley/automatic-report-generator)**  
-A configurable reporting CLI that turns structured data into PDF, HTML, and Excel reports.
-
-<sub>Python · Data processing · Reporting</sub>
-
-</td>
-</tr>
-</table>
+[Explore all repositories →](https://github.com/TheronRadley?tab=repositories)
 
 ### Tools & technologies
 
-**Languages** &nbsp; Python · TypeScript · JavaScript · Go · Rust · C · C++ · Zig · SQL  
-**Applications** &nbsp; React · Next.js · Node.js · Electron · Tailwind CSS  
-**Workflow** &nbsp; Git · Docker · CMake · GitHub Actions · Figma
+**Languages:** TypeScript, JavaScript, Python, Go, Rust, C, C++, Zig, Java, SQL
 
-### What matters in my work
+**Applications:** React, Next.js, Node.js, Electron, Tailwind CSS
 
-- **Useful before impressive.** Clear workflows, sensible defaults, and features that solve a real problem.
-- **Understand the internals.** Learn by implementing the underlying systems, not only by using existing abstractions.
-- **Build with care.** Testing, performance, security, and maintainability belong in the development process.
+**Workflow:** Git, Docker, CMake, GitHub Actions, Figma
 
 ---
 
-<div align="center">
-
-**Interested in collaborating or discussing a project?**
-
-[Get in touch](mailto:theron.radley.inquiries@gmail.com) &nbsp;·&nbsp; [Visit my website](https://theronradley.vercel.app)
-
-</div>
+Interested in collaborating or discussing a project? [Get in touch](mailto:theron.radley.inquiries@gmail.com).
